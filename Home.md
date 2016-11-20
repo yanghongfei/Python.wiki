@@ -1,2 +1,2 @@
-![](http://f.hiphotos.baidu.com/baike/w%3D268/sign=e2a135117d1ed21b79c929e3956fddae/faedab64034f78f092033e1079310a55b2191ccc.jpg)
+![](http://c.hiphotos.baidu.com/baike/c0%3Dbaike80%2C5%2C5%2C80%2C26/sign=d3c32eb1213fb80e18dc698557b8444b/0eb30f2442a7d9331abfc6f3ad4bd11373f0011e.jpg)![](http://f.hiphotos.baidu.com/baike/w%3D268/sign=e2a135117d1ed21b79c929e3956fddae/faedab64034f78f092033e1079310a55b2191ccc.jpg)
 XiaoFei,Python初学者！
